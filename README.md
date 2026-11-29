@@ -1,4 +1,4 @@
-Hi 👋, I'm Akash Ruppa <br>
+<b>Hi 👋, I'm Akash Ruppa<b> <br>
 Aspiring AI/ML Engineer | Python Developer | SQL Enthusiast
 
 # 💫 About Me:
